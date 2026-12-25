@@ -1,108 +1,42 @@
-
-<div align="center">
-
 # Kordal Systems
 
-### Secure software. Practical AI. Built for real work.
+**Built to be checked.**
 
-**Privacy-first tools · Applied AI · SaaS · Product Engineering**
+Kordal Systems is a software design and engineering company based in Kolkata, India. We build websites, web applications, SaaS products and AI systems for B2B companies and e-commerce brands. We also develop and maintain our own software.
 
-We build reliable, thoughtfully designed software that solves real problems for businesses, professionals, and everyday users.
+[Company website](https://kordalsystems.com/) · [Case studies](https://kordalsystems.com/work) · [Discuss a project](https://kordalsystems.com/contact)
 
-[**Official Website**](https://kordalsystems.com/) · [**Explore Products**](#our-products) · [**Our Approach**](#how-we-build)
+## What we build
 
-</div>
+- **Websites and e-commerce experiences.** We design product pages, business websites and customer journeys with a focus on accessibility and performance.
+- **Web applications and SaaS.** We build customer portals, dashboards and internal tools that connect business data with day-to-day operations.
+- **Applied AI.** We build document workflows that let people check extracted information against its source and review uncertain results.
 
----
+## Our products
 
-## Who We Are
+| Product | What it helps people do |
+| --- | --- |
+| [Rateslip](https://rateslip.in/) | Compare supplier quotes, purchase orders and invoices by landed cost per unit. |
+| [Zero-Trust PDF Studio](https://redactpdffree.com/) | Redact PDFs, check exports, remove metadata and flatten forms on the user’s device. |
+| [Print Labels From Excel](https://printlabelsfromexcel.com/) | Turn spreadsheet rows into printable labels with addresses, barcodes or QR codes. |
+| [Capital Gains Tax Calculator](https://capitalgainstaxcalc.com/) | Estimate US capital gains tax and review the steps behind the calculation. |
+| [WageCalcs](https://wagecalcs.com/) | Calculate overtime and paid time off, with links to the rules behind each result. |
+| [MySEtaxCalc](https://mysetaxcalc.com/) | Estimate US self-employment tax. |
 
-**Kordal Systems** is an independent software studio based in Kolkata, India, building secure web applications, AI-assisted business systems, and focused productivity tools.
+## How we verify our work
 
-We combine practical domain knowledge, purposeful design, and rigorous engineering to create software that is useful, transparent, and dependable.
+We start with the result someone needs to trust. In Rateslip, a buyer can trace a cost back to the supplier’s document. If a cost is missing, the software leaves it unpriced and explains what needs review.
 
-**Founder — Amiya Bera**
+In Zero-Trust PDF Studio, the saved file gets a separate check after export. Our [PDF redaction guide](https://redactpdffree.com/how-to-properly-redact-a-pdf) explains a defect we found, how we fixed it and what still needs a visual check.
 
-Leading product strategy, experience design, engineering, and applied AI development. Our focus is translating complex workflows into accessible, reliable software.
+Our release reviews cover automated tests, accessibility, performance and security. Our [case studies](https://kordalsystems.com/work) describe the constraints and results of individual projects.
 
-## Our Products
+## About this repository
 
-| Product | What It Does |
-|:---|:---|
-| **[Zero-Trust PDF Studio](https://redactpdffree.com/)** | Browser-local PDF redaction, verification, metadata removal, and flattening. Privacy-focused processing without uploading documents. |
-| **[Print Labels From Excel](https://printlabelsfromexcel.com/)** | Transform spreadsheets into print-ready labels locally in your browser. Supports label layouts, barcodes, QR codes, and printing adjustments. |
-| **[Rateslip](https://rateslip.in/)** | Procurement document comparison using reconciled landed cost per unit, with explicit safeguards against unsupported comparisons. |
-| **[Capital Gains Tax Calculator](https://capitalgainstaxcalc.com/)** | Web-based capital gains tax calculation tools. |
-| **[WageCalcs](https://wagecalcs.com/)** | Wage-related calculators and reference guides. |
-| **[MySEtaxCalc](https://mysetaxcalc.com/)** | Self-employment tax calculation tools. |
+This repository contains the [public GitHub profile](profile/README.md) for [Kordal Systems](https://github.com/Kordal-Systems). The product links above lead to live applications. Proprietary source code and client materials remain private.
 
-Each product has its own capabilities, supported scope, and limitations. Visit the official product websites for current details.
+For product support, use the contact channel on the relevant product website.
 
-## What We Do
-
-**AI & Intelligent Workflows**
-- AI-assisted document understanding
-- Evidence-grounded extraction and analysis
-- Human-controlled business automation
-- Deterministic validation and calculation systems
-
-**Privacy & Security Engineering**
-- Browser-local processing where appropriate
-- Secure document workflows
-- Access controls and data isolation
-- Verification-first product design
-
-**SaaS & Web Applications**
-- Full-stack product engineering
-- Cloud-native application architecture
-- API and workflow integration
-- Performance, accessibility, and reliability
-
-**Practical Software Tools**
-- Productivity and document utilities
-- Procurement and operational tools
-- Financial and wage calculators
-- Focused solutions for everyday business problems
-
-## How We Build
-
-Our engineering philosophy is straightforward:
-
-**Correctness before automation.**  
-Important calculations and decisions need verifiable foundations.
-
-**Privacy by design.**  
-Sensitive information deserves clear handling boundaries and appropriate protection.
-
-**Evidence over assumptions.**  
-Software should communicate uncertainty and limitations rather than invent answers.
-
-**Usability without unnecessary complexity.**  
-Sophisticated engineering should produce simpler experiences for users.
-
-**Validation before release.**  
-Testing, security review, and operational reliability are essential parts of building dependable products.
-
-## Our Direction
-
-We aim to make trustworthy software more accessible by combining practical business understanding, modern engineering, and responsible AI.
-
-Our work prioritizes products that deliver measurable utility rather than unnecessary features or complexity.
-
-## Open Engineering
-
-This organization may publish selected examples, technical documentation, reusable utilities, and open-source resources.
-
-**Our proprietary application source code, credentials, and customer data remain private.**
-
-Not every product in our portfolio is open source.
-
-## Connect
-
-**Website:** [kordalsystems.com](https://kordalsystems.com/)
-
-For product-specific support or inquiries, visit the respective official product website.
-
----
+[LinkedIn](https://www.linkedin.com/company/kordal-systems) · [hello@kordalsystems.com](mailto:hello@kordalsystems.com)
 
 <sub>© 2026 Kordal Systems. All rights reserved.</sub>
