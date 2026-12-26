@@ -14,7 +14,7 @@ Kordal Systems is a software design and engineering company in Kolkata, India. W
 ## Software you can try
 
 **[Rateslip](https://rateslip.in/) · Purchasing software, early access**  
-Compare two sample purchase orders. The material price rises by ₹41.20 per square metre and freight falls by the same amount. Both orders still cost ₹1,297.25 per m² before GST. Follow the calculation back to the supplier’s page.
+Compare two versions of the same sample purchase order. The material price rises by ₹41.20 per square metre and freight falls by the same amount. Both versions show a landed cost of ₹1,297.25 per m² before GST. Follow the calculation back to the supplier’s page.
 
 **[AI Team Builder](https://kordalsystems.com/resources/ai-team-builder) · Interactive exercise**  
 Choose a recurring task, decide which actions need approval and generate a prompt to test with an AI assistant. Use fictional details to try it.
