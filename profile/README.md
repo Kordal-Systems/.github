@@ -2,22 +2,39 @@
 
 **Built to be checked.**
 
-Kordal Systems is a software design and engineering company based in Kolkata, India. We build websites, web applications, SaaS products and AI systems for B2B companies and e-commerce brands. We also develop and maintain our own software.
+Kordal Systems is a software design and engineering company in Kolkata, India. We design websites for e-commerce brands and professional practices, build custom applications and SaaS products for business teams, and develop AI workflows with human approval and audit trails.
 
-[Visit Kordal Systems](https://kordalsystems.com/) · [Discuss a project](https://kordalsystems.com/contact)
+[Company website](https://kordalsystems.com/) · [Case studies](https://kordalsystems.com/work) · [Discuss a project](https://kordalsystems.com/contact)
 
-## Our products
+## Client websites
 
-**[Rateslip](https://rateslip.in/)** helps purchasing teams compare supplier quotes, purchase orders and invoices. Switch between the two sample orders to see how a higher unit price and lower freight can add up to the same landed cost.
+- **[Gemnye](https://gemnyestore.com/)** brings a single product to life through film, measurement drawings and a guide to fit and safety. [View the design process](https://kordalsystems.com/work/gemnye)
+- **[CA Swapan Pradhan](https://caswapanpradhan.com/)** combines an illustrated practice website with a filing calendar. Automated checks flag missing sources and block publication when deadlines need updating. [Explore the publishing checks](https://kordalsystems.com/work/ca-swapan-pradhan)
 
-**[Zero-Trust PDF Studio](https://redactpdffree.com/)** processes PDFs on your device. Open the sample bank statement, mark a value and export the file. The report shows what it checked and what still needs a visual review.
+## Software you can try
 
-**[Print Labels From Excel](https://printlabelsfromexcel.com/)** converts spreadsheet rows into printable labels with addresses, barcodes or QR codes. Preview the sample list and check alignment with a plain-paper test.
+**[Rateslip](https://rateslip.in/) · Purchasing software, early access**  
+Compare two sample purchase orders. The material price rises by ₹41.20 per square metre and freight falls by the same amount. Both orders still cost ₹1,297.25 per m² before GST. Follow the calculation back to the supplier’s page.
 
-## How we verify our work
+**[AI Team Builder](https://kordalsystems.com/resources/ai-team-builder) · Interactive exercise**  
+Choose a recurring task, decide which actions need approval and generate a prompt to test with an AI assistant. Use fictional details to try it.
 
-A PDF can look correct while the original text remains in the saved file. Our [guide to PDF redaction](https://redactpdffree.com/how-to-properly-redact-a-pdf) documents a defect we found in our own software, how we corrected it and the limits of automated checks.
+## Kordal Labs
 
-Our [case studies](https://kordalsystems.com/work) explain the constraints behind each project and how we tested the result.
+These five tools run in the browser without an account.
 
-[LinkedIn](https://www.linkedin.com/company/kordal-systems) · [hello@kordalsystems.com](mailto:hello@kordalsystems.com)
+| Product | Purpose |
+| --- | --- |
+| [Zero-Trust PDF Studio](https://redactpdffree.com/) | Redact PDFs, remove metadata and check the exported file. |
+| [Print Labels From Excel](https://printlabelsfromexcel.com/) | Create address, barcode and QR labels from a spreadsheet. |
+| [WageCalcs](https://wagecalcs.com/) | Calculate overtime and paid time off using federal and state rules. |
+| [Capital Gains Tax Calculator](https://capitalgainstaxcalc.com/) | Review a US capital gains estimate step by step. |
+| [My SE Tax Calc](https://mysetaxcalc.com/) | Estimate self-employment tax and quarterly payments. |
+
+## Engineering notes
+
+- [How an exported PDF retained content from a removed page, and how we fixed it](https://redactpdffree.com/how-to-properly-redact-a-pdf)
+- [How permissions govern what an MCP tool can do](https://kordalsystems.com/insights/mcp-tools-and-permissions)
+- [When an AI agent should act, stop or ask for help](https://kordalsystems.com/insights/agent-act-abstain-or-escalate)
+
+[Design systems](https://kordalsystems.com/services/design) · [Web applications](https://kordalsystems.com/services/web-applications) · [AI systems](https://kordalsystems.com/services/ai-systems) · [Email Kordal](mailto:hello@kordalsystems.com)
