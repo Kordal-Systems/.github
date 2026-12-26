@@ -21,7 +21,7 @@ Kordal Systems is a software design and engineering company based in Kolkata, In
 | [Print Labels From Excel](https://printlabelsfromexcel.com/) | Turn spreadsheet rows into printable labels with addresses, barcodes or QR codes. |
 | [Capital Gains Tax Calculator](https://capitalgainstaxcalc.com/) | Estimate US capital gains tax and review the steps behind the calculation. |
 | [WageCalcs](https://wagecalcs.com/) | Calculate overtime and paid time off, with links to the rules behind each result. |
-| [MySEtaxCalc](https://mysetaxcalc.com/) | Estimate US self-employment tax. |
+| [My SE Tax Calc](https://mysetaxcalc.com/) | Estimate US self-employment tax. |
 
 ## How we verify our work
 
